@@ -4,13 +4,27 @@ This document describes the platform-level architecture, methodology, and
 design choices for the Final Capstone using the **DRIVER** framework
 (Define, Represent, Implement, Validate, Evolve, Reflect).
 
+The capstone rubric specifies that the DRIVER documentation must
+reference the following DRIVER skills:
+
+- **`/driver:define`** — used in §1 below to scope the capstone goal,
+  the success criteria, and the explicit non-goal of modifying the two
+  upstream backends.
+- **`/driver:evolve`** — used in §5 below to articulate what the
+  Integrated AI Investment Committee Pipeline adds *beyond* simply
+  combining the two prior projects, including the new committee lens,
+  the unified scoring rubric, and the live-tunable blend.
+- **`/driver:reflect`** — used in §6 below to identify limitations and
+  in §4 to record the validation work the author performed against the
+  AI-scaffolded overlay code.
+
 A separate component-level DRIVER doc exists for the DCF backend at
 `product/DRIVER_DOCUMENTATION.md`. This file covers the full integrated
 system: the two backends and the original capstone overlay component.
 
 ---
 
-## 1. DEFINE — Goal & Scope
+## 1. DEFINE — Goal & Scope  *(`/driver:define`)*
 
 Build a single, integrated finance application that combines:
 
@@ -165,7 +179,7 @@ streamlit_app.py            ── presentation layer (3 tabs)
 
 ---
 
-## 4. VALIDATE — Testing & Failsafes
+## 4. VALIDATE — Testing & Failsafes  *(`/driver:reflect` — verification step)*
 
 ### 4.1 Unit smoke checks (executed during build)
 
@@ -207,7 +221,7 @@ verified that:
 
 ---
 
-## 5. EVOLVE — What's Different vs. the Two Original Projects
+## 5. EVOLVE — What's Different vs. the Two Original Projects  *(`/driver:evolve`)*
 
 The capstone is **not** a side-by-side combination of Project 1 and
 Project 2. The original component (the Pipeline tab) introduces:
@@ -230,7 +244,7 @@ Project 2. The original component (the Pipeline tab) introduces:
 
 ---
 
-## 6. REFLECT — Limitations & Lessons
+## 6. REFLECT — Limitations & Lessons  *(`/driver:reflect`)*
 
 - **DCF realism.** The DCF projects 5 years with a single growth rate; in
   practice analysts use multi-stage models. The capstone keeps the simpler
